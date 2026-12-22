@@ -1,0 +1,239 @@
+
+.ac-flight-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    background: rgba(18, 38, 58, 0.48);
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    overflow-y: auto;
+    padding: 24px;
+}
+
+.ac-flight-form {
+    width: min(760px, 100%);
+    background: white;
+    color: #172f46;
+    border-radius: 12px;
+    padding: 24px;
+    box-sizing: border-box;
+    margin: auto;
+}
+
+.ac-flight-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.ac-flight-heading h2 {
+    margin: 0 0 12px;
+}
+
+.ac-flight-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.ac-flight-grid label {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.ac-flight-grid input,
+.ac-flight-grid select {
+    width: 100%;
+    box-sizing: border-box;
+    min-height: 36px;
+}
+
+.ac-flight-note {
+    background: #eaf2f8;
+    padding: 10px;
+    border-radius: 6px;
+}
+
+
+.ac-cargo-section {
+    border-top: 1px solid #dfe6ee;
+    margin: 16px 0;
+    padding-top: 8px;
+}
+
+.ac-cargo-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 9px;
+    border: 1px solid #dfe6ee;
+    border-radius: 6px;
+    margin: 6px 0;
+}
+
+.ac-cargo-row input[type=checkbox] {
+    width: auto;
+    flex: 0 0 auto;
+}
+
+.ac-cargo-row > span:nth-child(2) {
+    flex: 1;
+}
+
+.ac-cargo-row small {
+    display: block;
+    color: #617589;
+}
+
+
+.ac-fleet {
+    margin: 0 0 24px;
+}
+
+.ac-fleet-grid {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit,
+        minmax(240px, 1fr)
+    );
+    gap: 12px;
+}
+
+.ac-fleet-card {
+    border: 1px solid #dfe6ee;
+    border-radius: 10px;
+    padding: 15px;
+    background: white;
+    color: #172f46;
+}
+
+.ac-fleet-card h3,
+.ac-fleet-card p {
+    margin: 7px 0;
+}
+
+.ac-fleet-status {
+    display: inline-block;
+    font-size: 13px;
+    font-weight: 600;
+    background: #e7eef6;
+    color: #245c98;
+    padding: 5px 9px;
+    border-radius: 6px;
+}
+
+.ac-fleet-status.FREE {
+    background: #dff3e5;
+    color: #24633b;
+}
+
+.ac-fleet-status.IN_FLIGHT {
+    background: #e7e5ff;
+    color: #4a43a0;
+}
+
+.ac-fleet-status.MAINTENANCE {
+    background: #fee9e9;
+    color: #932a2a;
+}
+
+.ac-fleet-status.LOADING,
+.ac-fleet-status.UNLOADING {
+    background: #fff0d6;
+    color: #845b0d;
+}
+
+
+@media (max-width: 600px) {
+
+    .ac-flight-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .ac-flight-overlay {
+        padding: 10px;
+    }
+
+    .ac-flight-form {
+        padding: 16px;
+    }
+
+    .ac-cargo-row {
+        flex-wrap: wrap;
+    }
+}
+
+.ac-distance-info {
+    background: #edf3f8;
+    border-left: 4px solid #176f93;
+    border-radius: 6px;
+    padding: 15px;
+    margin: 15px 0;
+    color: #132c44;
+}
+
+.ac-distance-info p {
+    margin: 8px 0 0;
+    font-size: 13px;
+}
+
+.ac-flight-form input[readonly] {
+    background: #edf3f8;
+    color: #176f93;
+    font-weight: bold;
+    cursor: default;
+}
+
+
+.ac-price-summary {
+    background: linear-gradient(120deg, #132c44, #176f93);
+    color: white;
+    padding: 24px;
+    border-radius: 10px;
+    margin: 22px 0;
+}
+
+.ac-price-summary h3 {
+    color: white;
+    margin-top: 0;
+}
+
+.ac-price-summary h2 {
+    color: white;
+    font-size: 32px;
+    margin: 10px 0 15px;
+}
+
+.ac-price-summary p,
+.ac-price-summary small {
+    color: #c6d8e6;
+}
+
+.ac-price-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #ffffff35;
+}
+
+.ac-price-grid span {
+    display: block;
+    font-size: 12px;
+    color: #b4c9dc;
+    margin-bottom: 8px;
+}
+
+.ac-price-grid strong {
+    color: white;
+    font-size: 18px;
+}
+
+@media (max-width: 700px) {
+    .ac-price-grid {
+        grid-template-columns: 1fr;
+    }
+}
